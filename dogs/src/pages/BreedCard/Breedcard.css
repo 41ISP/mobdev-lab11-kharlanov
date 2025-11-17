@@ -1,0 +1,25 @@
+.breed-page {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.breed-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all .3s ease-in-out;
+}
+
+.back-link:hover {
+    background-color: #555;
+}
